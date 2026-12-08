@@ -4,5 +4,5 @@ Public GitHub Pages export of sanitized Obsidian `Wikis/pages` pages.
 
 - Raw markdown files are excluded.
 - Full reviewed body content is rendered into HTML pages.
-- Generated: 2026-11-24T09:30:45.947356
-- Pages: 48
+- Generated: 2026-12-08T10:55:40.665719
+- Pages: 52

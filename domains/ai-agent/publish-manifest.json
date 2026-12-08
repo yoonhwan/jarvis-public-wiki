@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-24T09:30:45.849530",
+  "generated_at": "2026-12-08T10:54:57.748531",
   "source": "Wikis/pages",
   "domain": "ai-agent",
   "raw_markdown_files_included": false,
   "full_body_rendered": true,
-  "version": "20261124-092525-KST",
+  "version": "20261208-105254-KST",
   "categories": {
     "concept": {
       "folder": "pages/concepts",
@@ -28,6 +28,198 @@
     }
   },
   "pages": [
+    {
+      "title": "Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u",
+      "source": "Wikis/pages/entities/Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u.md",
+      "url": "pages/gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html",
+      "raw_body_merged": false,
+      "excerpt": "작성자: 슬램슬램 (@slamslam) · 게시 2026-12-06 22:44 KST · 좋아요 22",
+      "excerpt_hero": "작성자: 슬램슬램 (@slamslam) · 게시 2026-12-06 22:44 KST · 좋아요 22",
+      "excerpt_list": "작성자: 슬램슬램 (@slamslam) · 게시 2026-12-06 22:44 KST · 좋아요 22",
+      "date": "2026-12-06",
+      "hero_image": "",
+      "subtype": "entities",
+      "_sort": [
+        "2026-12-06",
+        1796566191.4052913
+      ]
+    },
+    {
+      "title": "야망이 에이전트의 병목이다 (Your Ambition is your Agent's Bottleneck)",
+      "source": "Wikis/pages/entities/야망이 에이전트의 병목이다 (Your Ambition is your Agent's Bottleneck).md",
+      "url": "pages/야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html",
+      "raw_body_merged": false,
+      "excerpt": "한 줄 요지: 지금 모델로도 목표의 10배·100배 버전은 생각보다 가능하다. 막는 것은 모델의 능력이 아니라 검증하고, 출시를 결정하고, 아닌 것을 접는 사람…",
+      "excerpt_hero": "한 줄 요지: 지금 모델로도 목표의 10배·100배 버전은 생각보다 가능하다. 막는 것은 모델의 능력이 아니라 검증하고, 출시를 결정하고, 아닌 것을 접는 사람 쪽이다.",
+      "excerpt_list": "한 줄 요지: 지금 모델로도 목표의 10배·100배 버전은 생각보다 가능하다. 막는 것은 모델의 능력이…",
+      "date": "2026-12-06",
+      "hero_image": "",
+      "subtype": "entities",
+      "_sort": [
+        "2026-12-06",
+        1796525921.1666822
+      ]
+    },
+    {
+      "title": "Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷",
+      "source": "Wikis/pages/entities/Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷.md",
+      "url": "pages/qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷.html",
+      "raw_body_merged": false,
+      "excerpt": "원문: <https://www.threads.com/@chepzel/post/Dgi4ndYiMgA>",
+      "excerpt_hero": "원문: <https://www.threads.com/@chepzel/post/Dgi4ndYiMgA>",
+      "excerpt_list": "원문: <https://www.threads.com/@chepzel/post/Dgi4ndYiMgA>",
+      "date": "2026-12-05",
+      "hero_image": "../assets/media/qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷/card.jpg",
+      "subtype": "entities",
+      "_sort": [
+        "2026-12-05",
+        1796468919.7405133
+      ]
+    },
+    {
+      "title": "Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙",
+      "source": "Wikis/pages/entities/Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙.md",
+      "url": "pages/lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html",
+      "raw_body_merged": false,
+      "excerpt": "로그인,결제 없이 UI 480개 복붙할 수 있는 사이트 찾음!",
+      "excerpt_hero": "로그인,결제 없이 UI 480개 복붙할 수 있는 사이트 찾음!",
+      "excerpt_list": "로그인,결제 없이 UI 480개 복붙할 수 있는 사이트 찾음!",
+      "date": "2026-12-05",
+      "hero_image": "",
+      "subtype": "entities",
+      "_sort": [
+        "2026-12-05",
+        1796431780.6901004
+      ]
+    },
+    {
+      "title": "나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것",
+      "source": "Wikis/pages/concepts/나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것.md",
+      "url": "pages/나만의-메신저-만들기-텔레그램이-공개한-것과-공개하지-않은-것.html",
+      "raw_body_merged": false,
+      "excerpt": "텔레그램은 앱 소스코드와 통신 규격(MTProto)을 공개했지만 핵심 서버 소스코드는 비공개다. 그래서 \"앱 복제\"와 \"메신저 서비스 전체 복제\"는 다르다. 개인·가족·회사용 메신저를 직접 운영하려면…",
+      "excerpt_hero": "텔레그램은 앱 소스코드와 통신 규격(MTProto)을 공개했지만 핵심 서버 소스코드는 비공개다. 그래서 \"앱 복제\"와 \"메신저 서비스 전체 복제\"는 다르다. 개인·가족·회사용 메신저를 직접 운영하려면 새로 만들지 말고 Matrix + Synapse + Element를 쓰라는 것이…",
+      "excerpt_list": "텔레그램은 앱 소스코드와 통신 규격(MTProto)을 공개했지만 핵심 서버 소스코드는 비공개다. 그래서 \"앱 복제\"와 \"메신저…",
+      "date": "2026-12-05",
+      "hero_image": "",
+      "subtype": "concepts",
+      "_sort": [
+        "2026-12-05",
+        1796431415.408203
+      ]
+    },
+    {
+      "title": "27년까지 집을 팔아야 하는 이유 — 장기보유특별공제, 2029년부터 보유분 폐지",
+      "source": "Wikis/pages/concepts/27년까지 집을 팔아야 하는 이유 — 장기보유특별공제, 2029년부터 보유분 폐지.md",
+      "url": "pages/27년까지-집을-팔아야-하는-이유-장기보유특별공제-2029년부터-보유분-폐지.html",
+      "raw_body_merged": false,
+      "excerpt": "2026-11-30 국회 상임위에서 의결된 양도세 장기보유특별공제 개편안은 공제 기준을 보유기간에서 거주기간으로 옮긴다. 2029년 양도분부터는 아무리 오래 보유해도 보유기간 공제가 0이 되고, 공제…",
+      "excerpt_hero": "2026-11-30 국회 상임위에서 의결된 양도세 장기보유특별공제 개편안은 공제 기준을 보유기간에서 거주기간으로 옮긴다. 2029년 양도분부터는 아무리 오래 보유해도 보유기간 공제가 0이 되고, 공제 한도도 2028년 20억원 → 2029년 10억원으로 줄어든다.",
+      "excerpt_list": "2026-11-30 국회 상임위에서 의결된 양도세 장기보유특별공제 개편안은 공제 기준을 보유기간에서 거주기간으로 옮긴다. 2029년 양도분부터는…",
+      "date": "2026-12-05",
+      "hero_image": "",
+      "subtype": "concepts",
+      "_sort": [
+        "2026-12-05",
+        1796424604.532043
+      ]
+    },
+    {
+      "title": "stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램",
+      "source": "Wikis/pages/entities/stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램.md",
+      "url": "pages/stack-diagram-문장-한-줄로-공식-로고-아키텍처-다이어그램.html",
+      "raw_body_merged": false,
+      "excerpt": "작성자 답글(원문 링크): https://github.com/caru-ini/stack-diagram",
+      "excerpt_hero": "작성자 답글(원문 링크): https://github.com/caru-ini/stack-diagram",
+      "excerpt_list": "작성자 답글(원문 링크): https://github.com/caru-ini/stack-diagram",
+      "date": "2026-12-02",
+      "hero_image": "",
+      "subtype": "entities",
+      "_sort": [
+        "2026-12-02",
+        1796173758.4324574
+      ]
+    },
+    {
+      "title": "ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장",
+      "source": "Wikis/pages/concepts/ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장.md",
+      "url": "pages/bytedance-seed-tts-3-0-elevenlabs의-경쟁자가-또-등장.html",
+      "raw_body_merged": false,
+      "excerpt": "ByteDance가 2026-12-01 공개한 음성 생성 모델 Seed TTS 3.0은 텍스트 안에 [laughs], [whispering] 같은 대괄호 제어 태그를 넣어 연기를 지시하는 방식이고, BytePlus…",
+      "excerpt_hero": "ByteDance가 2026-12-01 공개한 음성 생성 모델 Seed TTS 3.0은 텍스트 안에 [laughs], [whispering] 같은 대괄호 제어 태그를 넣어 연기를 지시하는 방식이고, BytePlus 종량제 $20/100만 자다.",
+      "excerpt_list": "ByteDance가 2026-12-01 공개한 음성 생성 모델 Seed TTS 3.0은 텍스트 안에 [laughs], [whispering] 같은…",
+      "date": "2026-12-02",
+      "hero_image": "../assets/media/bytedance-seed-tts-3-0-elevenlabs의-경쟁자가-또-등장/attached-image.jpg",
+      "subtype": "concepts",
+      "_sort": [
+        "2026-12-02",
+        1796167580.4622073
+      ]
+    },
+    {
+      "title": "Claude가 짠 러스트 API — 테스트 98 통과인데 운영에선 4분의 1만 맞았다",
+      "source": "Wikis/pages/workflows/Claude가 짠 러스트 API — 테스트 98 통과인데 운영에선 4분의 1만 맞았다.md",
+      "url": "pages/claude가-짠-러스트-api-테스트-98-통과인데-운영에선-4분의-1만-맞았다.html",
+      "raw_body_merged": false,
+      "excerpt": "Anthropic이 Claude Messages API를 파이썬에서 러스트로 옮겼다. 코드를 짜는 일은 빨랐다 — Claude가 핵심 요청 경로 첫 판을 약 일주일 만에 작성했다.…",
+      "excerpt_hero": "Anthropic이 Claude Messages API를 파이썬에서 러스트로 옮겼다. 코드를 짜는 일은 빨랐다 — Claude가 핵심 요청 경로 첫 판을 약 일주일 만에 작성했다. 병목은 그다음이었다. 새 코드가 옛 코드와 «똑같이» 동작하는지 확인하는 일이다.",
+      "excerpt_list": "Anthropic이 Claude Messages API를 파이썬에서 러스트로 옮겼다. 코드를 짜는 일은 빨랐다 — Claude가 핵심…",
+      "date": "2026-11-28",
+      "hero_image": "",
+      "subtype": "workflows",
+      "_sort": [
+        "2026-11-28",
+        1795916335.035782
+      ]
+    },
+    {
+      "title": "30가지 그래프·차트 용어 & AI 프롬프트",
+      "source": "Wikis/pages/entities/30가지 그래프·차트 용어 & AI 프롬프트.md",
+      "url": "pages/30가지-그래프-차트-용어-ai-프롬프트.html",
+      "raw_body_merged": false,
+      "excerpt": "AI에게 \"그래프 그려줘\"라고 할 때 원하는 그래프 이름이 생각나지 않으면 설명이 길어진다. 이 글은 대시보드에서 실제로 쓰는 차트 30종을 이름·용도·바로 쓸 수…",
+      "excerpt_hero": "AI에게 \"그래프 그려줘\"라고 할 때 원하는 그래프 이름이 생각나지 않으면 설명이 길어진다. 이 글은 대시보드에서 실제로 쓰는 차트 30종을 이름·용도·바로 쓸 수 있는 요청 프롬프트로 묶은 카드뉴스다.",
+      "excerpt_list": "AI에게 \"그래프 그려줘\"라고 할 때 원하는 그래프 이름이 생각나지 않으면 설명이 길어진다. 이 글은…",
+      "date": "2026-11-26",
+      "hero_image": "../assets/media/30가지-그래프-차트-용어-ai-프롬프트/card1.jpg",
+      "subtype": "entities",
+      "_sort": [
+        "2026-11-26",
+        1795639078.637854
+      ]
+    },
+    {
+      "title": "MACD 히스토그램 전환 + 볼린저밴드 확장 스윙 매매법 (작성자 주장 · 미검증)",
+      "source": "Wikis/pages/references/MACD 히스토그램 전환 + 볼린저밴드 확장 스윙 매매법 (작성자 주장 · 미검증).md",
+      "url": "pages/macd-히스토그램-전환-볼린저밴드-확장-스윙-매매법-작성자-주장-미검증.html",
+      "raw_body_merged": false,
+      "excerpt": "⚠️ 읽기 전: 이 글은 실적 인증이 없는 매매법 주장 + 텔레그램 유입 퍼널 글입니다.",
+      "excerpt_hero": "⚠️ 읽기 전: 이 글은 실적 인증이 없는 매매법 주장 + 텔레그램 유입 퍼널 글입니다.",
+      "excerpt_list": "⚠️ 읽기 전: 이 글은 실적 인증이 없는 매매법 주장 + 텔레그램 유입 퍼널…",
+      "date": "2026-11-26",
+      "hero_image": "",
+      "subtype": "references",
+      "_sort": [
+        "2026-11-26",
+        1795637305.3757117
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명",
+      "source": "Wikis/pages/entities/NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명.md",
+      "url": "pages/nvidia-nemotron-personas-korea-한국형-합성-페르소나-100만-명.html",
+      "raw_body_merged": false,
+      "excerpt": "작성자: miniminim71 · 게시: 2026-11-25 15:12 KST",
+      "excerpt_hero": "작성자: miniminim71 · 게시: 2026-11-25 15:12 KST",
+      "excerpt_list": "작성자: miniminim71 · 게시: 2026-11-25 15:12 KST",
+      "date": "2026-11-26",
+      "hero_image": "",
+      "subtype": "entities",
+      "_sort": [
+        "2026-11-26",
+        1795636342.982712
+      ]
+    },
     {
       "title": "여자 아이들 관계에서 내 아이에게 해줬던 말들",
       "source": "Wikis/pages/concepts/여자 아이들 관계에서 내 아이에게 해줬던 말들.md",
@@ -477,9 +669,9 @@
       ]
     },
     {
-      "title": "아빠와 매일 이걸 해요. 따뜻한데 지능까지 높은 아이들 특징 지식인초대석 EP.166 (김ᄇ 2",
-      "source": "Wikis/pages/concepts/아빠와 매일 이걸 해요. 따뜻한데 지능까지 높은 아이들 특징 지식인초대석 EP.166 (김ᄇ 2.md",
-      "url": "pages/ep-166-2.html",
+      "title": "아빠와 매일 이걸 해요. 따뜻한데 지능까지 높은 아이들 특징 지식인초대석 EP.166 (김붕년 교수 1부)",
+      "source": "Wikis/pages/concepts/아빠와 매일 이걸 해요. 따뜻한데 지능까지 높은 아이들 특징 지식인초대석 EP.166 (김붕년 교수 1부).md",
+      "url": "pages/아빠와-매일-이걸-해요-따뜻한데-지능까지-높은-아이들-특징-지식인초대석-ep-166-김붕년-교수-1부.html",
       "raw_body_merged": false,
       "excerpt": "아빠의 놀이 참여가 아이 발달(언어·사회성·지능)에 엄마의 참여와는 다른 방식으로, 그러나 동등하게 중요한 기여를 한다는 추적 연구(코트 연구) 소개가 핵심. 더불어 \"좋아 보이지만…",
       "excerpt_hero": "아빠의 놀이 참여가 아이 발달(언어·사회성·지능)에 엄마의 참여와는 다른 방식으로, 그러나 동등하게 중요한 기여를 한다는 추적 연구(코트 연구) 소개가 핵심. 더불어 \"좋아 보이지만 효과 없는\" 육아 투자(해외여행, 이른 영어유치원)와 사회성의 3대 기초 요소(애착·자기조절·공감)를…",
@@ -589,9 +781,9 @@
       ]
     },
     {
-      "title": "지능 높은 아이들이 어릴 때 공통적으로 해본 '1가지' ㅣ 지식인초대석 합석 EP.18 (최민 2",
-      "source": "Wikis/pages/concepts/지능 높은 아이들이 어릴 때 공통적으로 해본 '1가지' ㅣ 지식인초대석 합석 EP.18 (최민 2.md",
-      "url": "pages/1-ep-18-2.html",
+      "title": "지능 높은 아이들이 어릴 때 공통적으로 해본 '1가지' ㅣ 지식인초대석 합석 EP.18 (최민준 X 원민우)",
+      "source": "Wikis/pages/concepts/지능 높은 아이들이 어릴 때 공통적으로 해본 '1가지' ㅣ 지식인초대석 합석 EP.18 (최민준 X 원민우).md",
+      "url": "pages/지능-높은-아이들이-어릴-때-공통적으로-해본-1가지-지식인초대석-합석-ep-18-최민준-x-원민우.html",
       "raw_body_merged": false,
       "excerpt": "아들TV 최민준 소장과 발달심리 전문가 원민우 교수가 아들/딸 양육의 차이를 축으로, 감정 코칭·기질 이해·몰입 지키기·애착 형성·반반 육아·완벽주의 등 양육 전반을 다룬 대담.…",
       "excerpt_hero": "아들TV 최민준 소장과 발달심리 전문가 원민우 교수가 아들/딸 양육의 차이를 축으로, 감정 코칭·기질 이해·몰입 지키기·애착 형성·반반 육아·완벽주의 등 양육 전반을 다룬 대담. \"집중/몰입 지키기\"는 여러 주제 중 하나일 뿐이고, 실제로는 감정 코칭…",
@@ -1005,9 +1197,9 @@
       ]
     },
     {
-      "title": "새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리ᄒ 2",
-      "source": "Wikis/pages/entities/새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리ᄒ 2.md",
-      "url": "pages/2-90-2.html",
+      "title": "새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리합니다",
+      "source": "Wikis/pages/entities/새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리합니다.md",
+      "url": "pages/새벽-2시-아무도-없는-사무실에서-화면-깨진-노트북-한-대가-카톡-대화방-90개를-정리합니다.html",
       "raw_body_merged": false,
       "excerpt": "새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리합니다.",
       "excerpt_hero": "새벽 2시, 아무도 없는 사무실에서 화면 깨진 노트북 한 대가 카톡 대화방 90개를 정리합니다.",
@@ -4029,9 +4221,9 @@
       ]
     },
     {
-      "title": "최고 엔지니어링 팀처럼 완벽한 웹 앱을 개발할 수 있도록 도와주는 클로드 프ᄅ 2",
-      "source": "Wikis/pages/references/최고 엔지니어링 팀처럼 완벽한 웹 앱을 개발할 수 있도록 도와주는 클로드 프ᄅ 2.md",
-      "url": "pages/2.html",
+      "title": "최고 엔지니어링 팀처럼 완벽한 웹 앱을 개발할 수 있도록 도와주는 클로드 프로",
+      "source": "Wikis/pages/references/최고 엔지니어링 팀처럼 완벽한 웹 앱을 개발할 수 있도록 도와주는 클로드 프로.md",
+      "url": "pages/page.html",
       "raw_body_merged": false,
       "excerpt": "클로드에게 구글/Vercel/Stripe/Netflix 등 세계 최고 기업의 시니어 엔지니어 역할을 부여하여, 웹 앱 개발의 각 영역(아키텍처, 프론트엔드, 백엔드, DB, 인증, 결제, 실시간, DevOps…",
       "excerpt_hero": "클로드에게 구글/Vercel/Stripe/Netflix 등 세계 최고 기업의 시니어 엔지니어 역할을 부여하여, 웹 앱 개발의 각 영역(아키텍처, 프론트엔드, 백엔드, DB, 인증, 결제, 실시간, DevOps, 테스트, 프로젝트 관리, 디자인 시스템, 코드 리뷰)에 대해 프로덕션 레벨의…",

@@ -1,0 +1,122 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명 · Jarvis Wiki</title><link rel="stylesheet" href="../assets/style.css"></head><body><main class="wrap"><header><a class="badge" href="../index.html?v=20261208-105254-KST">Jarvis Wiki / ai-agent</a><h1>NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명</h1><p class="muted">Public GitHub Pages export · full wiki body rendered · raw files excluded</p></header><nav class="breadcrumb"><a href="../../../index.html?v=20261208-105254-KST">Portal</a> &rsaquo; <a href="../../../categories/ai-agent-coding.html?v=20261208-105254-KST">AI 에이전트·코딩</a> &rsaquo; <span>NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명</span></nav><h1>NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명</h1>
+<blockquote>Source candidate from <code>News-Links/2026-11-26 NVIDIA Nemotron-Personas-Korea 100만 합성 페르소나/README.md</code></blockquote>
+<h2>Source Content</h2>
+<h1>NVIDIA Nemotron-Personas-Korea — 한국형 합성 페르소나 100만 명</h1>
+<blockquote>Threads 글(<code>@miniminim71</code>, 2026-11-25 15:12 KST)이 소개한 NVIDIA의 한국형 합성 페르소나 데이터셋.</blockquote>
+<blockquote>포스트 주장은 &quot;고객조사에 쓰라&quot;는 활용 제안이고, 데이터셋 카드·Hugging Face API 실측값은 아래 «핵심 정보» 표에 정리했다.</blockquote>
+<h2>원문 (Main Post)</h2>
+<p>작성자: <strong>miniminim71</strong> · 게시: 2026-11-25 15:12 KST</p>
+<blockquote>[고객조사 할 때 이 데이터 쓰세요.]</blockquote>
+<blockquote></blockquote>
+<blockquote>NVIDIA가 한국의 실제 인구통계를 기반으로 합성한 100만 명의 가상 고객 데이터를 공개했습니다.</blockquote>
+<blockquote></blockquote>
+<blockquote>nvidia/Nemotron-Personas-Korea</blockquote>
+<blockquote></blockquote>
+<blockquote>이걸 Claude Haiku 같은 저비용 AI와 연결하면,</blockquote>
+<blockquote></blockquote>
+<blockquote>1. 출시 전 가상 고객 1,000명에게 구매하지 않을 이유 묻기</blockquote>
+<blockquote>2. 고객군별 광고 카피 A/B 테스트 시뮬레이션</blockquote>
+<blockquote>3. 상세페이지의 구매 이탈 요인 탐색</blockquote>
+<blockquote>4. 예상 악성 리뷰를 통한 제품 개선</blockquote>
+<blockquote></blockquote>
+<blockquote>등이 가능합니다.</blockquote>
+<blockquote></blockquote>
+<blockquote>특히 고객에게 &quot;왜 구매할 것 같아요?&quot;보다 &quot;왜 구매하지 않을 건가요?&quot;를 물어보세요.</blockquote>
+<blockquote></blockquote>
+<blockquote>실제 시장조사 전에 내 사업의 허점을 찾는 용도로 굉장히 유용합니다.</blockquote>
+<p>첨부: Hugging Face 데이터셋 카드 링크 미리보기 (<code>nvidia/Nemotron-Personas-Korea · Datasets at Hugging Face</code>). 포스트 자체 이미지·캐러셀은 없다.</p>
+<h2>댓글 스레드 (Reply Thread)</h2>
+<table><thead><tr><th>작성자</th><th>구분</th><th>내용</th></tr></thead><tbody>
+<tr><td>daily<em>life</em>voyager</td><td>질문</td><td>&quot;가상 공개 데이터를 민간에서는 어떻게 쓰이나요?&quot;</td></tr>
+<tr><td>miniminim71</td><td>작성자 답글</td><td>&quot;저같은 경우에 그냥 제품리뷰를 시키는 방식 보다는 클로드 서브에이전트나 워크플로우에 위 데이터를 주입해서 리뷰를 시키는게 더 효율적이었습니다!&quot;</td></tr>
+<tr><td>sweethyoung</td><td>댓글</td><td>&quot;와.... 미챠따&quot;</td></tr>
+<tr><td>miniminim71</td><td>작성자 댓글</td><td>데이터셋 링크 + &quot;도움이 되셨다면 리포스팅을 통해 널리 알려주세요!&quot;</td></tr>
+</tbody></table>
+<p>작성자 답글의 핵심: 단순 &quot;리뷰 생성 프롬프트&quot;보다 <strong>워크플로우/서브에이전트에 페르소나를 주입</strong>하는 방식이 실제로 더 유효했다는 경험담. (본인 경험 서술이며 수치·비교 실험 결과는 없음)</p>
+<h2>핵심 정보 (Hugging Face 실측, 2026-11-26 조회)</h2>
+<table><thead><tr><th>항목</th><th>값</th><th>기준·단위</th><th>의미·판단</th></tr></thead><tbody>
+<tr><td>ID</td><td><code>nvidia/Nemotron-Personas-Korea</code></td><td>HF datasets</td><td>작성자 주장과 일치</td></tr>
+<tr><td>레코드 수</td><td><strong>1,000,000</strong></td><td>행(record)</td><td>카드 <code>num<em>examples</code>·datasets-server <code>num</em>rows</code> 모두 100만</td></tr>
+<tr><td>페르소나</td><td><strong>7,000,000</strong></td><td>페르소나</td><td>1레코드당 7종(직업·스포츠·예술·여행·음식·가족·요약)</td></tr>
+<tr><td>필드 수</td><td><strong>26</strong></td><td>컬럼</td><td>페르소나 7 + 속성 6 + 인구통계·지리 12 + uuid 1</td></tr>
+<tr><td>토큰 규모</td><td><strong>1.7B</strong></td><td>토큰 (페르소나 1B)</td><td>카드 자체 집계</td></tr>
+<tr><td>용량(압축)</td><td><strong>1.98GB</strong> (9 parquet 샤드)</td><td>압축 파일 합계</td><td>실측 tree 합계 1,984,406,022 bytes</td></tr>
+<tr><td>용량(원본)</td><td><strong>4.20GB</strong></td><td>dataset_size</td><td>4,195,142,595 bytes</td></tr>
+<tr><td>라이선스</td><td><strong>CC BY 4.0</strong></td><td>상업·비상업 모두 허용</td><td>출처 표기 의무</td></tr>
+<tr><td>게이트</td><td><strong>없음</strong> (gated=false)</td><td>접근 제한</td><td>토큰 없이 바로 받을 수 있음</td></tr>
+<tr><td>공개일</td><td><strong>2026-04-20</strong></td><td>HF createdAt</td><td>카드 표기 &quot;Released on April 20th, 2026&quot;와 일치</td></tr>
+<tr><td>최종 수정</td><td>2026-06-22</td><td>HF lastModified</td><td>포스트(11-25)보다 5개월 앞선 데이터</td></tr>
+<tr><td>다운로드</td><td>7,721</td><td>HF 집계</td><td>—</td></tr>
+<tr><td>좋아요</td><td>601</td><td>HF 집계</td><td>—</td></tr>
+<tr><td>연령 범위</td><td><strong>만 19세 이상만</strong></td><td>카드 명시</td><td>미성년 페르소나 없음 → 아동·학원·키즈 제품 조사엔 부적합</td></tr>
+<tr><td>지역</td><td>17개 시도 · 252여 시군구</td><td>행정구역</td><td><code>province</code> / <code>district</code> 필드</td></tr>
+<tr><td>이름</td><td>118개 성씨 · 21,400개 이름 · 고유 전체이름 <strong>209,167</strong></td><td>카드 분석</td><td>단, 이름은 <strong>컬럼이 아니라 페르소나 텍스트 안</strong>에 들어 있다</td></tr>
+</tbody></table>
+<h3>생성 방식 (카드 기준)</h3>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>생성 도구</td><td>NVIDIA <strong>NeMo Data Designer</strong> (합성 데이터용 복합 AI 시스템)</td></tr>
+<tr><td>통계 모델</td><td>자체 <strong>확률적 그래프 모델(PGM)</strong></td></tr>
+<tr><td>문장 생성 모델</td><td><code>google/gemma-4-31B-it</code> (Apache-2.0)</td></tr>
+<tr><td>시드 데이터</td><td>KOSIS 국가통계포털 · 대법원(출생연도·성별·이름) · 국민건강보험공단 건강검진정보(2024-12-31) · 한국농촌경제연구원 2024 식품소비행태조사 · NAVER Cloud(설계 단계 시드·도메인 지식)</td></tr>
+</tbody></table>
+<h3>필드 목록 (26개 실측)</h3>
+<ul>
+<li>식별자: <code>uuid</code></li>
+<li>페르소나 7종: <code>professional<em>persona</code> · <code>sports</em>persona</code> · <code>arts<em>persona</code> · <code>travel</em>persona</code> · <code>culinary<em>persona</code> · <code>family</em>persona</code> · <code>persona</code>(요약)</li>
+<li>페르소나 속성 6종: <code>cultural<em>background</code> · <code>skills</em>and<em>expertise</code>(+<code></em>list</code>) · <code>hobbies<em>and</em>interests</code>(+<code><em>list</code>) · <code>career</em>goals<em>and</em>ambitions</code></li>
+<li>인구통계·지리 12종: <code>sex</code> · <code>age</code> · <code>marital<em>status</code> · <code>military</em>status</code> · <code>family<em>type</code> · <code>housing</em>type</code> · <code>education<em>level</code> · <code>bachelors</em>field</code> · <code>occupation</code> · <code>district</code> · <code>province</code> · <code>country</code></li>
+</ul>
+<p>※ 필드 목록에 <strong>이름 컬럼은 없다</strong>. 이름(예: &quot;전기태 씨&quot;)은 페르소나 서술문 안에 자연어로 등장한다 — 카드의 «포함되지 않은 항목» 절과 필드 목록이 이 점에서 일치한다.</p>
+<h3>실측 샘플 행 (datasets-server, offset 0 / offset 700000)</h3>
+<table><thead><tr><th>필드</th><th>offset 0</th><th>offset 700000</th></tr></thead><tbody>
+<tr><td>요약 페르소나</td><td>광주 서구 하역 현장에서 평생 일한 70대 가장, 성실하고 사교적</td><td>진해에서 성장한 81세 여성, 꼼꼼한 살림과 배드민턴</td></tr>
+<tr><td>sex / age</td><td>남자 / 74</td><td>여자 / 81</td></tr>
+<tr><td>marital_status</td><td>배우자있음</td><td>배우자있음</td></tr>
+<tr><td>occupation</td><td>하역 및 적재 관련 단순 종사원</td><td>무직</td></tr>
+<tr><td>province / district</td><td>광주 / 광주-서구</td><td>경상남 / 경상남-창원시 진해구</td></tr>
+<tr><td>education_level</td><td>초등학교</td><td>초등학교</td></tr>
+</tbody></table>
+<p>→ 서술문이 사투리·지역 맛집·산행·가족 관계까지 구체적이라, 단순 인구통계 표가 아니라 <strong>&quot;말투와 생활사가 있는 가상 인터뷰이&quot;</strong> 로 쓸 수 있는 형태다.</p>
+<h2>포스트가 제안한 활용 4가지 (작성자 주장)</h2>
+<ol>
+<li>출시 전 가상 고객 1,000명에게 <strong>&quot;구매하지 않을 이유&quot;</strong> 묻기</li>
+<li>고객군별 <strong>광고 카피 A/B 테스트 시뮬레이션</strong></li>
+<li>상세페이지의 <strong>구매 이탈 요인 탐색</strong></li>
+<li><strong>예상 악성 리뷰</strong>를 통한 제품 개선</li>
+</ol>
+<p>작성자의 방법론 포인트: &quot;왜 살 것 같아요?&quot;보다 <strong>&quot;왜 안 살 건가요?&quot;</strong> 를 묻는다 — 칭찬 유도 질문은 LLM이든 사람이든 답이 무해하게 나오기 때문.</p>
+<h2>한계·주의 (카드가 직접 밝힌 것 + 실측에서 보이는 것)</h2>
+<ul>
+<li><strong>변수 독립성 가정</strong>: PGM 특성상 성별·소득·학력·전공이 직업에 <strong>독립적으로</strong> 영향을 준다고 가정. 성별×전공 같은 교호작용은 모델링되지 않음 → &quot;여성 공대 졸업자의 특정 직업 분포&quot; 같은 조합 해석엔 오차.</li>
+<li><strong>젠더 미반영</strong>: 생물학적 sex만 있고, gender에 대한 국내 공공통계가 없어 반영 불가(카드 명시).</li>
+<li><strong>성인만</strong>: 19세 이상 한정. 아동·청소년 타깃 제품 검증 불가.</li>
+<li><strong>가상 인물</strong>: 실존 인물과 유사해도 우연. 이름·서술을 실존인물 프로파일링에 쓰면 안 됨.</li>
+<li><strong>시점</strong>: 시드 통계가 2024~2026년 공개 자료. 이후 사회 변화는 반영되지 않음.</li>
+<li><strong>&quot;실제 시장조사 대체&quot;는 카드가 주장하지 않는다</strong>: 카드의 의도된 용도는 소버린 AI 학습·편향 완화·응답 다양성이고, 고객조사 시뮬레이션은 <strong>포스트 작성자의 활용 제안</strong>이다. 도입 판단 시 이 구분을 유지해야 한다.</li>
+</ul>
+<h2>확인된 것 / 확인 안 된 것</h2>
+<p><strong>확인됨 (Hugging Face API·데이터셋 카드·datasets-server 실측)</strong></p>
+<ul>
+<li>100만 레코드 / 700만 페르소나 / 26필드 / 1.7B 토큰 / 무료·비게이트 / CC BY 4.0</li>
+<li>2026-04-20 공개, 최종 수정 2026-06-22, 다운로드 7,721 · 좋아요 601</li>
+<li>생성 스택(NeMo Data Designer + gemma-4-31B-it)과 시드 기관 5곳</li>
+<li>성인(19세+) 한정, 변수 독립성 가정, 이름 컬럼 부재</li>
+</ul>
+<p><strong>확인 안 됨</strong></p>
+<ul>
+<li>&quot;Claude Haiku에 연결하면 실제 고객조사만큼 유효하다&quot; — 포스트 주장이며, 정확도·재현율 비교 실험 근거는 원문·카드 어디에도 없음</li>
+<li>1,000명 샘플링 → 응답 생성까지의 비용·소요 시간 (토큰 1.7B 전체를 매번 쓰는 구조가 아니므로 실사용 비용은 샘플 수 기준으로 별도 산정 필요)</li>
+<li>포스트의 좋아요·리포스트 수 (Threads 카운터는 라벨 없이 출력되어 집계 불가)</li>
+</ul>
+<h2>참고 자료</h2>
+<table><thead><tr><th>자료</th><th>URL</th></tr></thead><tbody>
+<tr><td>데이터셋 카드</td><td><a href="https://huggingface.co/datasets/nvidia/Nemotron-Personas-Korea">https://huggingface.co/datasets/nvidia/Nemotron-Personas-Korea</a></td></tr>
+<tr><td>HF API (메타데이터)</td><td><a href="https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-Korea">https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-Korea</a></td></tr>
+<tr><td>NeMo Data Designer</td><td><a href="https://github.com/NVIDIA-NeMo/DataDesigner">https://github.com/NVIDIA-NeMo/DataDesigner</a></td></tr>
+<tr><td>KOSIS 국가통계포털</td><td><a href="https://kosis.kr">https://kosis.kr</a></td></tr>
+<tr><td>원문 Threads</td><td><a href="https://www.threads.com/@miniminim71/post/DgJ2-4fGLuc">https://www.threads.com/@miniminim71/post/DgJ2-4fGLuc</a></td></tr>
+</tbody></table>
+<h3>로드 예시</h3>
+<pre><code>from datasets import load_dataset
+
+nemotron_personas = load_dataset(&quot;nvidia/Nemotron-Personas-Korea&quot;)</code></pre><section class="sourcebox"><h2>Source Trace</h2><ul><li><code>News-Links/2026-11-26 NVIDIA Nemotron-Personas-Korea 100만 합성 페르소나/README.md</code></li></ul></section><section class="related"><h2>같은 카테고리 다른 글 — AI 에이전트·코딩</h2><ul><li><span class="card-date">2026-12-06</span> <a href="gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html?v=20261208-105254-KST">Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u</a></li><li><span class="card-date">2026-12-06</span> <a href="야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html?v=20261208-105254-KST">야망이 에이전트의 병목이다 (Your Ambition is your Agent&#x27;s Bottleneck)</a></li><li><span class="card-date">2026-12-05</span> <a href="qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷.html?v=20261208-105254-KST">Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</a></li><li><span class="card-date">2026-12-05</span> <a href="lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html?v=20261208-105254-KST">Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙</a></li><li><span class="card-date">2026-12-05</span> <a href="나만의-메신저-만들기-텔레그램이-공개한-것과-공개하지-않은-것.html?v=20261208-105254-KST">나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</a></li></ul></section><div class="footer">Generated from Obsidian Wikis/ai-agent. Raw markdown files are not included in this repository; their reviewed body content is rendered into these public wiki pages.</div></main></body></html>

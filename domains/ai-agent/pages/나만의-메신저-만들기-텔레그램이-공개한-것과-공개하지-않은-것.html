@@ -1,0 +1,99 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것 · Jarvis Wiki</title><link rel="stylesheet" href="../assets/style.css"></head><body><main class="wrap"><header><a class="badge" href="../index.html?v=20261208-105254-KST">Jarvis Wiki / ai-agent</a><h1>나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</h1><p class="muted">Public GitHub Pages export · full wiki body rendered · raw files excluded</p></header><nav class="breadcrumb"><a href="../../../index.html?v=20261208-105254-KST">Portal</a> &rsaquo; <a href="../../../categories/ai-agent-coding.html?v=20261208-105254-KST">AI 에이전트·코딩</a> &rsaquo; <span>나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</span></nav><h1>나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</h1>
+<blockquote>Source candidate from <code>News-Links/2026-12-05 나만의 메신저 만들기 - 텔레그램 공개범위와 Matrix 운영/README.md</code></blockquote>
+<h2>Source Content</h2>
+<h1>나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</h1>
+<ul>
+<li>원문: <a href="https://www.threads.com/@miniminim71/post/DgglBq8GCFH">https://www.threads.com/@miniminim71/post/DgglBq8GCFH</a></li>
+<li>공유 링크: <a href="https://www.threads.com/share/<em>pYimwVSl">https://www.threads.com/share/</em>pYimwVSl</a></li>
+<li>작성: miniminim (@miniminim71), 2026-12-04 10:58 KST</li>
+<li>형태: 텍스트 포스트 1개 + 작성자 이어쓰기 6개 (총 7파트), 좋아요 89</li>
+<li>첨부: 이미지·카드뉴스·링크 카드 없음 (텍스트 전용)</li>
+</ul>
+<h2>한눈 요약</h2>
+<p>텔레그램은 앱 소스코드와 통신 규격(MTProto)을 공개했지만 <strong>핵심 서버 소스코드는 비공개</strong>다. 그래서 &quot;앱 복제&quot;와 &quot;메신저 서비스 전체 복제&quot;는 다르다. 개인·가족·회사용 메신저를 직접 운영하려면 새로 만들지 말고 <strong>Matrix + Synapse + Element</strong>를 쓰라는 것이 글의 결론이다. 본문이 인용한 텔레그램 사실 3가지(서버 비공개 · 일반 채팅과 비밀 대화의 차이 · 개인정보 처리방침 5.2항 메타데이터 12개월)는 모두 1차 출처에서 확인됐다.</p>
+<h2>텔레그램이 공개한 것 / 공개하지 않은 것</h2>
+<table><thead><tr><th>대상</th><th>상태</th><th>근거</th></tr></thead><tbody>
+<tr><td>안드로이드 앱</td><td>공개</td><td><code>TelegramMessenger/Telegram-Android</code></td></tr>
+<tr><td>iOS 앱</td><td>공개</td><td><code>TelegramMessenger/Telegram-iOS</code></td></tr>
+<tr><td>PC 앱</td><td>공개</td><td><code>telegram-macos</code>, <code>Unigram</code></td></tr>
+<tr><td>통신 규격</td><td>공개</td><td><code>core.telegram.org/mtproto</code></td></tr>
+<tr><td>서버 코드</td><td>비공개</td><td>공개 저장소 목록에 서버 없음</td></tr>
+<tr><td>비밀 대화 암호화</td><td>공개</td><td>앱 코드에 구현 포함</td></tr>
+</tbody></table>
+<h2>포스트가 설명한 구조</h2>
+<ol>
+<li><strong>구성 3요소</strong> — 클라이언트(내 폰의 앱), 서버(메시지 전달·관리), 프로토콜(주고받는 규칙).</li>
+<li><strong>복제의 경계</strong> — 앱 코드는 복제할 수 있어도, 메시지를 중계하고 저장하는 서버는 공개되지 않았다. 여기서 &quot;앱 복제&quot;와 &quot;서비스 복제&quot;가 갈린다.</li>
+<li><strong>텔레그램 채팅 두 종류</strong></li>
+<ul>
+<ul>
+<li>일반 채팅: 서버에 암호화해 저장 → 새 기기에서 로그인해도 이전 대화를 불러올 수 있다.</li>
+<li>비밀 대화: 종단간 암호화, 시작한 기기에서만 확인 가능, 로그아웃하면 사라진다.</li>
+<li>일반 그룹 채팅은 종단간 암호화 대상이 아니다.</li>
+</ul>
+</ul>
+<li><strong>종단간 암호화의 의미</strong> — 내 폰에서 암호화하고 받는 사람 폰에서 해독한다. 중간 서버는 암호문만 전달하므로 서버 운영자에게도 내용을 읽을 권한이 없다.</li>
+<li><strong>내용이 아닌 정보(메타데이터)</strong> — 누가 접속했는지, 언제 보냈는지, 어떤 IP로 접속했는지. 내용 암호화와 통신 기록 보호는 별개 문제다.</li>
+<li><strong>직접 만들 때의 현실적 경로</strong> — Matrix(통신 규격), Synapse(직접 운영하는 서버), Element(스마트폰·PC 앱). 서버까지 소스 공개이고, 자체 운영하면서 종단간 암호화 채팅이 된다.</li>
+<li><strong>목적별 정리</strong></li>
+<ul>
+<ul>
+<li>구현 원리를 공부한다 → 텔레그램 소스코드</li>
+<li>모든 대화에 기본 종단간 암호화 → Signal</li>
+<li>가족·회사 전용 서버 운영 → Matrix + Element</li>
+</ul>
+</ul>
+</ol>
+<h2>본문 주장 검증 (1차 출처 실측, 2026-12-05)</h2>
+<table><thead><tr><th>항목</th><th>실측값</th><th>확인 방법</th><th>판단</th></tr></thead><tbody>
+<tr><td>텔레그램 공개 저장소</td><td>31개</td><td>GitHub Org API</td><td>일치</td></tr>
+<tr><td>Android 앱 stars</td><td>30,530</td><td>GitHub API</td><td>공개 확인</td></tr>
+<tr><td>iOS 앱 stars</td><td>9,557</td><td>GitHub API</td><td>공개 확인</td></tr>
+<tr><td>Windows 앱 stars</td><td>5,590</td><td><code>Unigram</code></td><td>공개 확인</td></tr>
+<tr><td>서버 저장소</td><td>없음</td><td>공개 목록</td><td><strong>본문 주장 일치</strong></td></tr>
+<tr><td>Synapse stars</td><td>4,850</td><td>GitHub API</td><td>공개 확인</td></tr>
+<tr><td>Synapse forks</td><td>682</td><td>GitHub API</td><td>운영 사례 존재</td></tr>
+<tr><td>Synapse 라이선스</td><td>AGPL-3.0</td><td>GitHub API</td><td>서버 자체 운영 가능</td></tr>
+<tr><td>메타데이터 보관</td><td>최대 12개월</td><td>개인정보 5.2항</td><td><strong>본문 주장 일치</strong></td></tr>
+</tbody></table>
+<ul>
+<li>개인정보 처리방침 5.2항 원문: &quot;we may collect metadata such as your IP address, devices and Telegram apps you&#x27;ve used, history of username changes... If collected, this metadata can be kept for 12 months maximum.&quot; → 본문의 &quot;5.2항 / 최대 12개월&quot; 표기와 일치.</li>
+<li>텔레그램 FAQ도 &quot;Cloud Chats(개인·그룹)는 서버 저장, Secret Chats만 종단간 암호화&quot;로 본문과 같은 구분을 쓴다.</li>
+<li>통신 규격 공개: <code>core.telegram.org/mtproto</code> 및 <code>core.telegram.org/api</code> 모두 200 응답.</li>
+</ul>
+<h2>목적별 선택지 정리</h2>
+<table><thead><tr><th>목적</th><th>선택</th><th>이유</th></tr></thead><tbody>
+<tr><td>구현 원리 학습</td><td>텔레그램 클라이언트 코드</td><td>실사용 규모의 실제 구현</td></tr>
+<tr><td>기본 종단간 암호화</td><td>Signal</td><td>전 대화 기본 적용</td></tr>
+<tr><td>자체 서버 운영</td><td>Matrix + Synapse</td><td>서버 코드 공개, 자체 호스팅</td></tr>
+<tr><td>앱만 필요</td><td>Element</td><td>Synapse에 붙는 클라이언트</td></tr>
+</tbody></table>
+<h2>확인된 것</h2>
+<ul>
+<li>포스트가 인용한 텔레그램 관련 수치·정책 3건은 텔레그램 공식 페이지에서 그대로 확인됨.</li>
+<li><code>TelegramMessenger</code> 조직과 <code>element-hq/synapse</code> 저장소는 실재하며 2026-12-05 기준 활발히 갱신 중.</li>
+<li>이 포스트는 텍스트 전용이며 이미지·카드뉴스·외부 링크 카드는 붙어 있지 않음.</li>
+</ul>
+<h2>확인 안 된 것</h2>
+<ul>
+<li>작성자의 전문성·소속은 프로필에서 확인하지 않음 (팔로워 수 등 미확보).</li>
+<li>댓글은 페이지 로드분 1건만 확보 — 전체 댓글 수는 미확인.</li>
+<li>Synapse 운영 난이도·비용(서버 사양)은 포스트에 없음. 본문은 &quot;직접 운영&quot; 가능성만 말한다.</li>
+<li>Signal의 &quot;모든 대화 기본 종단간 암호화&quot;는 포스트 서술이며, 이 노트에서 Signal 공식 문서로 재확인하지는 않았다.</li>
+</ul>
+<h2>댓글 (다른 사용자)</h2>
+<ul>
+<li><code>ericssam_english</code>: &quot;스하리 완료합니다^^&quot; (본문과 무관한 인사)</li>
+</ul>
+<h2>참고 링크</h2>
+<ul>
+<li>텔레그램 공개 조직: <a href="https://github.com/TelegramMessenger">https://github.com/TelegramMessenger</a></li>
+<li>텔레그램 Android: <a href="https://github.com/TelegramMessenger/Telegram-Android">https://github.com/TelegramMessenger/Telegram-Android</a></li>
+<li>MTProto 규격: <a href="https://core.telegram.org/mtproto">https://core.telegram.org/mtproto</a></li>
+<li>텔레그램 개인정보 처리방침: <a href="https://telegram.org/privacy">https://telegram.org/privacy</a></li>
+<li>텔레그램 FAQ: <a href="https://telegram.org/faq">https://telegram.org/faq</a></li>
+<li>Synapse: <a href="https://github.com/element-hq/synapse">https://github.com/element-hq/synapse</a></li>
+<li>Matrix 규격: <a href="https://spec.matrix.org/latest/">https://spec.matrix.org/latest/</a></li>
+<li>Element: <a href="https://element.io/">https://element.io/</a></li>
+<li>Signal: <a href="https://signal.org/">https://signal.org/</a></li>
+</ul><section class="sourcebox"><h2>Source Trace</h2><ul><li><code>News-Links/2026-12-05 나만의 메신저 만들기 - 텔레그램 공개범위와 Matrix 운영/README.md</code></li></ul></section><section class="related"><h2>같은 카테고리 다른 글 — AI 에이전트·코딩</h2><ul><li><span class="card-date">2026-12-06</span> <a href="gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html?v=20261208-105254-KST">Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u</a></li><li><span class="card-date">2026-12-06</span> <a href="야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html?v=20261208-105254-KST">야망이 에이전트의 병목이다 (Your Ambition is your Agent&#x27;s Bottleneck)</a></li><li><span class="card-date">2026-12-05</span> <a href="qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷.html?v=20261208-105254-KST">Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</a></li><li><span class="card-date">2026-12-05</span> <a href="lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html?v=20261208-105254-KST">Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙</a></li><li><span class="card-date">2026-12-05</span> <a href="27년까지-집을-팔아야-하는-이유-장기보유특별공제-2029년부터-보유분-폐지.html?v=20261208-105254-KST">27년까지 집을 팔아야 하는 이유 — 장기보유특별공제, 2029년부터 보유분 폐지</a></li></ul></section><div class="footer">Generated from Obsidian Wikis/ai-agent. Raw markdown files are not included in this repository; their reviewed body content is rendered into these public wiki pages.</div></main></body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램 · Jarvis Wiki</title><link rel="stylesheet" href="../assets/style.css"></head><body><main class="wrap"><header><a class="badge" href="../index.html?v=20261208-105254-KST">Jarvis Wiki / ai-agent</a><h1>stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램</h1><p class="muted">Public GitHub Pages export · full wiki body rendered · raw files excluded</p></header><nav class="breadcrumb"><a href="../../../index.html?v=20261208-105254-KST">Portal</a> &rsaquo; <a href="../../../categories/ai-agent-coding.html?v=20261208-105254-KST">AI 에이전트·코딩</a> &rsaquo; <span>stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램</span></nav><h1>stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램</h1>
+<blockquote>Source candidate from <code>News-Links/2026-12-02 stack-diagram - 공식 로고로 아키텍처 다이어그램/README.md</code></blockquote>
+<h2>Source Content</h2>
+<h1>stack-diagram — 문장 한 줄로 공식 로고 아키텍처 다이어그램</h1>
+<h2>본문 (Main Post)</h2>
+<blockquote>드디어 제대로된 다이어그램 스킬을 찾았습니다.</blockquote>
+<blockquote></blockquote>
+<blockquote>저는 평소 설계할때 다이어그램을 많이 그리는데요.</blockquote>
+<blockquote>기존 다이어그램 스킬들은 계층을 섞거나 아이콘을 하나도 안써서 직관적이지 않았는데</blockquote>
+<blockquote></blockquote>
+<blockquote>stack-diagram 이녀석은 딱 맘에드네요</blockquote>
+<p>작성자 답글(원문 링크): <code><a href="https://github.com/caru-ini/stack-diagram</code>">https://github.com/caru-ini/stack-diagram`</a></p>
+<p>게시글 반응(수집 시점): 좋아요 <strong>710</strong>, 답글 <strong>25</strong></p>
+<h2>무엇인가</h2>
+<ul>
+<li><strong>Agent skill</strong> (Claude Code · Codex · Cursor 등 skills 지원 에이전트용). 서비스가 아니라 <strong>오픈소스 스킬 + 렌더러</strong>다.</li>
+<li>입력: &quot;우리 스택은 Next.js + Vercel, DB는 Neon…&quot; 같은 <strong>문장 한 줄</strong>.</li>
+<li>출력: <strong>자체완결 HTML 1개</strong>(폰트·로고 인라인) + 그 HTML을 스크린샷해 만든 <strong>PNG(라이트/다크)</strong> + React/TSX 컴포넌트.</li>
+</ul>
+<table><thead><tr><th>항목</th><th>값</th><th>기준·단위</th><th>의미·판단</th></tr></thead><tbody>
+<tr><td>저장소</td><td><code>caru-ini/stack-diagram</code></td><td>GitHub</td><td>스킬 본체·템플릿·아이콘 스크립트</td></tr>
+<tr><td>스타</td><td><strong>3,061</strong></td><td>2026-12-02 조회</td><td>만든 지 한 달(2026-11-01 생성)에 3천</td></tr>
+<tr><td>라이선스</td><td><strong>MIT</strong></td><td>GitHub API</td><td>코드 자유 사용. 단 아이콘 재배포는 별도 제한</td></tr>
+<tr><td>언어</td><td>TypeScript</td><td>GitHub API</td><td>렌더 파이프라인은 Python 3.9+</td></tr>
+<tr><td>설치</td><td><code>npx skills add caru-ini/stack-diagram</code></td><td>공식 README</td><td>스킬 폴더 복사 후 에이전트가 SKILL.md 를 읽음</td></tr>
+<tr><td>PNG 요건</td><td>Playwright + Chromium</td><td>스크립트</td><td>렌더는 브라우저 스크린샷 방식</td></tr>
+</tbody></table>
+<h2>아이콘 — 여기가 핵심</h2>
+<p>공식 아이콘 패키지를 <strong>런타임에 직접 받아</strong> 쓴다(3자 재배포본 아님).</p>
+<ul>
+<li><strong>AWS</strong>: <code>name:aws/&lt;Service&gt;</code> — AWS 공식 아이콘 패키지. 아이콘 자체에 사각 배경이 있어 <code>tile bare</code> 로 얹고, 그룹은 AWS 자체 작도 규칙(AWS Cloud → region → vpc → public/private)을 따른다.</li>
+<li><strong>Google Cloud</strong>: <code>name:gcp/&lt;Product&gt;</code> — Google 공식 패키지. 카테고리 아이콘 규칙(예: Cloud Load Balancing → Networking)을 따른다.</li>
+<li><strong>Azure</strong>: <code>name:azure/&lt;Name&gt;</code> — Microsoft 공식 아이콘 패키지. 서비스 전체 이름을 아이콘 옆에 쓰는 규칙.</li>
+<li>그 외 Kubernetes(<code>k8s/&lt;Resource&gt;</code>), CNCF, Databricks, svgl/devicon/gilbarbara(브랜드 로고), Lucide(추상 개념 픽토그램).</li>
+</ul>
+<h2>실측 — 내가 직접 돌려본 것 (2026-12-02)</h2>
+<p>이 맥에서 스킬을 클론해 <strong>AWS · GCP · Azure 3장을 실제로 그려 PNG로 export</strong> 했다. 아이콘은 전부 공식 패키지에서 fetch(성공 로그 확인), PNG는 <code>render_png.py</code>(Playwright/Chromium headless)로 렌더, 렌더 결과는 vision 으로 눈으로 검수(화살표가 라벨 텍스트를 지나던 1차 렌더는 경로 수정 후 재렌더).</p>
+<ul>
+<li><code>sd_aws.png</code> — CloudFront → (S3 / ALB → Fargate → RDS), VPC + public/private subnet 표기</li>
+<li><code>sd_gcp.png</code> — Cloud Load Balancing → GKE → (Cloud SQL / Cloud Storage), VPC + asia-northeast3</li>
+<li><code>sd_azure.png</code> — Front Door → App Service → (Azure SQL / Blob Storage), koreacentral + VNet</li>
+</ul>
+<p>각 PNG 옆의 <code>*_built.html</code> 이 원본(자체완결)이다. 스킬 저장소 경로: <code>~/.hermes/cache/scratch/stack-diagram/skills/stack-diagram</code>.</p>
+<p><strong>렌더 환경 주의</strong>: 이 맥의 <code>playwright</code>(pip) 가 기대하는 Chromium 리비전이 캐시(1255)와 달라 <code>python3 -m playwright install chromium</code> 으로 1217 을 추가 설치해야 PNG 렌더가 됐다. 설치 없이 돌리면 <code>Executable doesn&#x27;t exist … chromium<em>headless</em>shell-1217</code> 로 죽는다.</p>
+<h2>설치·사용</h2>
+<pre><code>npx skills add caru-ini/stack-diagram      # 에이전트 스킬로 설치
+# 이후 대화에서: &quot;우리 스택 그려줘: …&quot; → 스킬이 아이콘 fetch → HTML 빌드 → PNG 렌더</code></pre>
+<p>스킬 내부 스크립트: <code>fetch<em>icons.py</code>(아이콘) → <code>build.py</code>(HTML 인라인) → <code>render</em>png.py</code>(PNG). 좌표는 <code>references/geometry.md</code> 규칙(노드 박스 132×100, 중심 140px 간격, 라벨 텍스트를 지나는 화살표 금지).</p>
+<h2>확인된 것 / 확인 안 된 것</h2>
+<ul>
+<li><strong>확인</strong>: 저장소 존재·MIT·3,061 스타·2026-11-01 생성, 공식 아이콘 fetch 성공, PNG 3장 실제 렌더, 문장→다이어그램 흐름, <code>npx skills add</code> 설치 커맨드(README).</li>
+<li><strong>확인 안 함</strong>: 갤러리(<code>stacks.caru.moe</code>) 공개 업로드 동작, Claude 앱에서 <code>stack-diagram.zip</code> 업로드 경로의 실제 동작.</li>
+<li><strong>주의</strong>: AWS·Google·Microsoft 아이콘은 각 사가 &quot;다이어그램·문서용&quot;으로 허용한 것이고 <strong>아이콘 파일 재배포는 미확인</strong>이다(README 도 저장소에 아이콘 패키지를 넣지 말라고 적는다). 사내 저장소에 아이콘을 커밋하지 말 것.</li>
+</ul><section class="sourcebox"><h2>Source Trace</h2><ul><li><code>News-Links/2026-12-02 stack-diagram - 공식 로고로 아키텍처 다이어그램/README.md</code></li></ul></section><section class="related"><h2>같은 카테고리 다른 글 — AI 에이전트·코딩</h2><ul><li><span class="card-date">2026-12-06</span> <a href="gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html?v=20261208-105254-KST">Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u</a></li><li><span class="card-date">2026-12-06</span> <a href="야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html?v=20261208-105254-KST">야망이 에이전트의 병목이다 (Your Ambition is your Agent&#x27;s Bottleneck)</a></li><li><span class="card-date">2026-12-05</span> <a href="qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷.html?v=20261208-105254-KST">Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</a></li><li><span class="card-date">2026-12-05</span> <a href="lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html?v=20261208-105254-KST">Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙</a></li><li><span class="card-date">2026-12-05</span> <a href="나만의-메신저-만들기-텔레그램이-공개한-것과-공개하지-않은-것.html?v=20261208-105254-KST">나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</a></li></ul></section><div class="footer">Generated from Obsidian Wikis/ai-agent. Raw markdown files are not included in this repository; their reviewed body content is rendered into these public wiki pages.</div></main></body></html>

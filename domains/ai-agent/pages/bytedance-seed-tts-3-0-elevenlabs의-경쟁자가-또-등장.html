@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장 · Jarvis Wiki</title><link rel="stylesheet" href="../assets/style.css"></head><body><main class="wrap"><header><a class="badge" href="../index.html?v=20261208-105254-KST">Jarvis Wiki / ai-agent</a><h1>ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장</h1><p class="muted">Public GitHub Pages export · full wiki body rendered · raw files excluded</p></header><nav class="breadcrumb"><a href="../../../index.html?v=20261208-105254-KST">Portal</a> &rsaquo; <a href="../../../categories/ai-agent-coding.html?v=20261208-105254-KST">AI 에이전트·코딩</a> &rsaquo; <span>ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장</span></nav><h1>ByteDance Seed TTS 3.0 — ElevenLabs의 경쟁자가 또 등장</h1>
+<blockquote>Source candidate from <code>News-Links/2026-12-02 ByteDance Seed TTS 3.0/README.md</code></blockquote>
+<h2>Source Content</h2>
+<h1>ByteDance Seed TTS 3.0 — &quot;ElevenLabs의 경쟁자가 또 등장&quot;</h1>
+<h2>한 줄 요지</h2>
+<p>ByteDance가 2026-12-01 공개한 음성 생성 모델 <strong>Seed TTS 3.0</strong>은 텍스트 안에 <code>[laughs]</code>, <code>[whispering]</code> 같은 대괄호 제어 태그를 넣어 연기를 지시하는 방식이고, BytePlus 종량제 <strong>$20/100만 자</strong>다.</p>
+<h2>원문 포스트 (@choi.openai, 2026-12-02 01:00 KST)</h2>
+<blockquote>ElevenLabs의 경쟁자가 또 등장했네요.</blockquote>
+<blockquote></blockquote>
+<blockquote>ByteDance가 새로운 음성 생성 AI 모델 Seed TTS 3.0을 공개했습니다.</blockquote>
+<blockquote></blockquote>
+<blockquote>1,000종 이상의 목소리와 100개 이상의 언어, 17종의 중국어 방언을 지원하는데요.</blockquote>
+<blockquote></blockquote>
+<blockquote>80종 이상의 제어 태그를 통해 웃음, 호흡, 감정, 말하는 속도 등을 세밀하게 조절할 수 있습니다.</blockquote>
+<blockquote></blockquote>
+<blockquote>수초 분량의 음성 녹음만으로 목소리를 복제하고, 다른 언어로 말하더라도 기존 목소리의 특징을 유지할 수 있다고 합니다.</blockquote>
+<p>첨부 이미지 1장은 AI타임스 영상 썸네일(제목 &quot;Introducing Seed TTS 3.0&quot;, 하단 배너 &quot;목소리를 만드는 데 그치지 않고, 목소리마다 연기까지 연출해요&quot;)이다. 포스트 본문에 이미지 출처 링크는 없다.</p>
+<figure class="media"><img src="../assets/media/bytedance-seed-tts-3-0-elevenlabs의-경쟁자가-또-등장/attached-image.jpg" alt="첨부 이미지"><figcaption>첨부 이미지</figcaption></figure>
+<h2>댓글 스레드</h2>
+<table><thead><tr><th>작성자</th><th>내용</th></tr></thead><tbody>
+<tr><td>@lyingdragon.co</td><td>&quot;비용은요?&quot;</td></tr>
+<tr><td>@choi.openai</td><td>&quot;문서 :&quot; + BytePlus API 문서 링크 (HTTP Streaming)</td></tr>
+</tbody></table>
+<p>비용 질문에 작성자가 공식 문서 링크로만 답했고, 요금 액수는 스레드에 적히지 않았다. 아래 요금은 그 문서의 Pricing 페이지에서 직접 확인한 값이다.</p>
+<h2>핵심 스펙 (BytePlus 공식 문서 실측)</h2>
+<table><thead><tr><th>항목</th><th>값</th><th>단위</th><th>의미·판단</th></tr></thead><tbody>
+<tr><td>공개 프리셋</td><td><strong>543</strong></td><td>개</td><td>3.0 공개 Voice List 표를 직접 세어 확인</td></tr>
+<tr><td>지원 언어</td><td><strong>119</strong></td><td>개</td><td>문서 표기 &quot;100+&quot; · 표 행 수 실측</td></tr>
+<tr><td>중국어 방언 코드</td><td><strong>16</strong></td><td>개</td><td><code>zh-CN-x-*</code> 실측 (+광둥어 = 17)</td></tr>
+<tr><td>제어 태그</td><td><strong>82</strong></td><td>개</td><td>감정 31 · 전달 23 · 발성 28</td></tr>
+<tr><td>1회 입력</td><td><strong>10,000</strong></td><td>자</td><td>약 9분 분량</td></tr>
+<tr><td>출력 포맷</td><td>3</td><td>종</td><td>mp3 · pcm · ogg_opus</td></tr>
+<tr><td>샘플레이트</td><td>8k~48k</td><td>Hz</td><td>ogg_opus는 48k 고정</td></tr>
+<tr><td>비트레이트</td><td>64k·160k</td><td>bps</td><td>pcm은 해당 없음</td></tr>
+<tr><td>속도 배율</td><td>0.5~2.0</td><td>배</td><td>기본 1.0</td></tr>
+<tr><td>피치</td><td>-12~+12</td><td>반음</td><td>기본 0</td></tr>
+<tr><td>문장 뒤 무음</td><td>0~30,000</td><td>ms</td><td>마지막 문장에만 붙음</td></tr>
+</tbody></table>
+<p>모델 id는 <code>dola-seed-tts-3.0</code>이다. 프리셋 목소리는 원 화자의 언어와 무관하게 100개 이상 언어를 모두 합성하고, 한 언어로 복제한 목소리도 다른 언어를 말할 수 있다.</p>
+<h2>요금 (BytePlus Pricing, 2026-11-26 갱신)</h2>
+<table><thead><tr><th>구분</th><th>값</th><th>단위</th><th>의미</th></tr></thead><tbody>
+<tr><td>TTS 3.0</td><td><strong>$20</strong></td><td>USD / 100만 자</td><td>종량제 전용 (선불 패키지 없음)</td></tr>
+<tr><td>TTS 2.0</td><td>$30</td><td>USD / 100만 자</td><td>종량제 · 별도 선불 패키지 존재</td></tr>
+<tr><td>TTS 2.0 선불</td><td>$550</td><td>USD / 2,000만 자</td><td>1년 · 100K자 $2.80부터</td></tr>
+<tr><td>동시성 추가</td><td>$10</td><td>USD / QPS / 월</td><td>기본 10 QPS 무료</td></tr>
+</tbody></table>
+<p>과금 문자 기준: 중국어 1자 = <strong>2자</strong>, 영문·그리스 문자·구두점·공백·개행 = 각 1자. SSML과 오디오 태그 문자도 같은 단가로 과금된다.</p>
+<h2>API 요약 (HTTP 단방향 스트리밍)</h2>
+<ul>
+<li>엔드포인트: <code>POST <a href="https://voice.ap-southeast-1.bytepluses.com/api/v3/text-to-speech/{voice<em>id}/streaming</code>">https://voice.ap-southeast-1.bytepluses.com/api/v3/text-to-speech/{voice</em>id}/streaming`</a></li>
+<li>헤더: <code>X-Api-Key</code> 필수, <code>Content-Type: application/json</code>, <code>X-Request-Id</code> 선택</li>
+<li>본문 주요 값: <code>text</code>(또는 <code>ssml</code>) · <code>model<em>id</code> · <code>language</em>code</code>(기본 auto) · <code>output<em>format</code> · <code>voice</em>settings</code> · <code>enable<em>subtitle</code> · <code>pronunciation</em>dictionary</code> · <code>session_id</code></li>
+<li>응답: JSONL 이벤트 스트림 — <code>ready</code> → <code>audio</code>(base64 청크) → <code>alignment</code>(워드 타임스탬프, 옵션) → <code>final</code>(<code>TTS<em>STREAM</em>FINAL<em>REASON</em>CLOSED</code>)</li>
+</ul>
+<pre><code>VOICE=multi_female_tuanzi_v3_uranus_bigtts
+BASE=https://voice.ap-southeast-1.bytepluses.com/api/v3/text-to-speech
+curl -fNsS &quot;$BASE/$VOICE/streaming&quot; \
+  -H &#x27;X-Api-Key: ***&#x27; \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -d &#x27;{&quot;text&quot;: &quot;Hello, welcome to speech synthesis.&quot;, &quot;model_id&quot;: &quot;dola-seed-tts-3.0&quot;}&#x27; \
+  | jq -r --unbuffered &#x27;select(.event == &quot;audio&quot;) | .audio&#x27; \
+  | while IFS= read -r chunk; do printf &#x27;%s&#x27; &quot;$chunk&quot; | base64 --decode; done &gt; speech.mp3</code></pre>
+<h2>포스트 주장 vs 문서 실측</h2>
+<table><thead><tr><th>항목</th><th>포스트</th><th>공식 문서</th><th>판정</th></tr></thead><tbody>
+<tr><td>목소리 수</td><td>1,000종 이상</td><td>3.0 공개 목록 <strong>543</strong></td><td>회사 주장은 &quot;제공 전체 기준&quot; — 3.0 공개분은 543</td></tr>
+<tr><td>제어 태그</td><td>80종 이상</td><td><strong>82개</strong></td><td>일치</td></tr>
+<tr><td>언어</td><td>100개 이상</td><td><strong>119개</strong></td><td>일치</td></tr>
+<tr><td>중국어 방언</td><td>17종</td><td>방언 코드 <strong>16</strong> + 광둥어 = 17</td><td>계산상 일치 (표준 만다린 제외 기준)</td></tr>
+<tr><td>복제</td><td>수초 녹음</td><td>문서에서 최소 길이 확인 못 함</td><td>미확인</td></tr>
+</tbody></table>
+<p>1,000+ 목소리는 BytePlus가 &quot;서비스 전체 제공량&quot;으로 말하는 수치이고, 3.0 문서의 공개 프리셋 표는 543개다. 17개 중국어 방언도 &quot;제공 전체 기준&quot;이라는 단서가 붙는다.</p>
+<h2>확인 안 된 것 (원문·문서 확인 결과)</h2>
+<ul>
+<li>음성 복제 최소 오디오 길이(&quot;수초&quot;)는 BytePlus 문서에서 해당 페이지를 찾지 못해 미확인이다.</li>
+<li>포스트의 좋아요·조회수 등 참여 수치는 라벨 없이 출력돼 수치를 적지 않았다.</li>
+<li>&quot;ElevenLabs 경쟁자&quot;는 작성자의 평가이고, 3자 매체가 인용한 Eleven v4 $80/100만 자는 공식 가격표가 아니라 집계 사이트 값이다.</li>
+<li>첨부 이미지의 원 영상(AI타임스) 링크는 포스트에 없다.</li>
+</ul>
+<h2>참고 자료</h2>
+<ul>
+<li>원문 포스트: <a href="https://www.threads.com/@choi.openai/post/DgaXACuASOI">https://www.threads.com/@choi.openai/post/DgaXACuASOI</a></li>
+<li>공유 단축링크: <a href="https://www.threads.com/share/BAawTu8-sb">https://www.threads.com/share/BAawTu8-sb</a></li>
+<li>모델 개요: <a href="https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3">https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3</a></li>
+<li>HTTP 스트리밍 API: <a href="https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming">https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming</a></li>
+<li>지원 언어: <a href="https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support">https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support</a></li>
+<li>보이스 목록: <a href="https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-voice-list">https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-voice-list</a></li>
+<li>요금: <a href="https://docs.byteplus.com/en/docs/byteplusvoice/TTS<em>Billing">https://docs.byteplus.com/en/docs/byteplusvoice/TTS</em>Billing</a></li>
+</ul><section class="sourcebox"><h2>Source Trace</h2><ul><li><code>News-Links/2026-12-02 ByteDance Seed TTS 3.0/README.md</code></li></ul></section><section class="related"><h2>같은 카테고리 다른 글 — AI 에이전트·코딩</h2><ul><li><span class="card-date">2026-12-06</span> <a href="gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html?v=20261208-105254-KST">Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u</a></li><li><span class="card-date">2026-12-06</span> <a href="야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html?v=20261208-105254-KST">야망이 에이전트의 병목이다 (Your Ambition is your Agent&#x27;s Bottleneck)</a></li><li><span class="card-date">2026-12-05</span> <a href="qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷.html?v=20261208-105254-KST">Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</a></li><li><span class="card-date">2026-12-05</span> <a href="lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html?v=20261208-105254-KST">Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙</a></li><li><span class="card-date">2026-12-05</span> <a href="나만의-메신저-만들기-텔레그램이-공개한-것과-공개하지-않은-것.html?v=20261208-105254-KST">나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</a></li></ul></section><div class="footer">Generated from Obsidian Wikis/ai-agent. Raw markdown files are not included in this repository; their reviewed body content is rendered into these public wiki pages.</div></main></body></html>

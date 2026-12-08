@@ -1,0 +1,106 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷 · Jarvis Wiki</title><link rel="stylesheet" href="../assets/style.css"></head><body><main class="wrap"><header><a class="badge" href="../index.html?v=20261208-105254-KST">Jarvis Wiki / ai-agent</a><h1>Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</h1><p class="muted">Public GitHub Pages export · full wiki body rendered · raw files excluded</p></header><nav class="breadcrumb"><a href="../../../index.html?v=20261208-105254-KST">Portal</a> &rsaquo; <a href="../../../categories/ai-agent-coding.html?v=20261208-105254-KST">AI 에이전트·코딩</a> &rsaquo; <span>Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</span></nav><h1>Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok s — STRATA 대시보드 인증샷</h1>
+<blockquote>Source candidate from <code>News-Links/2026-12-05 Qwen4-35B-A3B 4080 185tok/README.md</code></blockquote>
+<h2>Source Content</h2>
+<h1>Qwen4-35B-A3B, RTX 4080 16GB에서 185 tok/s — STRATA 대시보드 인증샷</h1>
+<p>원문: &lt;<a href="https://www.threads.com/@chepzel/post/Dgi4ndYiMgA&gt;">https://www.threads.com/@chepzel/post/Dgi4ndYiMgA&gt;</a></p>
+<p>로컬 추론 엔진 <strong>STRATA</strong> 의 터미널 대시보드 화면을 올린 짧은 인증 글이다. 35B MoE 모델(Qwen4-35B-A3B)을 4비트로 양자화해 16GB 그래픽카드 한 장에서 1M 컨텍스트 설정으로 돌리고, 생성 속도 <strong>185.0 tok/s</strong> 를 찍었다는 주장. 댓글 91개가 붙으며 각자 자기 하드웨어 수치를 올리는 스레드가 됐다.</p>
+<figure class="media"><img src="../assets/media/qwen4-35b-a3b-rtx-4080-16gb에서-185-tok-s-strata-대시보드-인증샷/card.jpg" alt="STRATA 대시보드 화면 (원문 첨부 이미지)"><figcaption>STRATA 대시보드 화면 (원문 첨부 이미지)</figcaption></figure>
+<h2>핵심 수치 (첨부 이미지 · 화면 표기 그대로)</h2>
+<table><thead><tr><th>항목</th><th>값</th><th>단위·기준</th><th>의미</th></tr></thead><tbody>
+<tr><td>속도</td><td><strong>185.0</strong></td><td>tok/s</td><td>화면 표기 &quot;average of the run&quot;</td></tr>
+<tr><td>컨텍스트 상한</td><td><strong>1024K</strong></td><td>토큰</td><td>서버 설정값</td></tr>
+<tr><td>사용 컨텍스트</td><td><strong>677</strong></td><td>토큰 (0%)</td><td>캡처 시점 채움량</td></tr>
+<tr><td>VRAM</td><td><strong>15.1 / 16</strong></td><td>GB</td><td>RTX 4080 16GB</td></tr>
+<tr><td>전문가 캐시</td><td><strong>4,142</strong></td><td>개 · 8.1GB</td><td>VRAM 상주 expert 수</td></tr>
+<tr><td>시스템 RAM</td><td><strong>50.7 / 64</strong></td><td>GB</td><td>DDR5 64GB</td></tr>
+<tr><td>GPU 부하</td><td><strong>0</strong></td><td>%</td><td>상태 Idle</td></tr>
+<tr><td>전력</td><td><strong>5</strong></td><td>W (한도 340)</td><td>Idle</td></tr>
+<tr><td>CPU</td><td><strong>2</strong></td><td>%</td><td>8코어 · 16스레드</td></tr>
+<tr><td>PCIe</td><td><strong>Gen1 x16</strong></td><td>링크 폭</td><td>Idle, 최대 Gen4</td></tr>
+</tbody></table>
+<h2>원문 본문 (전문)</h2>
+<pre><code>Qwen 4 35B-A3B US_Q4_K_XL
+1M de contexto:
+185 tok/seg
+
+- Nvidia 4080 (16GB)
+- 64GB DDR5
+- Ryzen 9800X3D</code></pre>
+<p>스페인어 혼용(&quot;de contexto&quot; = 컨텍스트). 양자화 이름은 Unsloth 표기가 <code>UD-Q4<em>K</em>XL</code> 인데 원문은 <code>US<em>Q4</em>K_XL</code> 로 적혀 있다 — 오타로 보인다.</p>
+<h2>이미지가 보여주는 것</h2>
+<ul>
+<li>STRATA 터미널 앱 Overview 화면. 상단 탭 7개: Overview · Serving · Requests · Engine · Hardware · Logs · Connect.</li>
+<li>서버 주소는 로컬(127.0.0.1:8080), 모델 표기는 <code>qwen4-35b-a3b-ud-q4<em>k</em>xl 1024K</code>.</li>
+<li>최근 요청 4건 모두 Done. prompt 토큰 143 / 52 / 24 / 23, reused 48 / 20 / 0 / 0 — 아주 짧은 요청만 돌린 기록이다.</li>
+<li>즉 이 화면은 &quot;돌아간다&quot; 는 증명이고, 성능 벤치마크 표는 아니다.</li>
+</ul>
+<h2>⚠️ 숫자 읽기 — 185 tok/s 는 1M 컨텍스트 속도가 아니다</h2>
+<p>이 노트에서 가장 중요한 판단이다.</p>
+<ul>
+<li>화면의 Context fill 은 <strong>677 / 1024K (0%)</strong> — 측정 시점 컨텍스트가 사실상 비어 있었다.</li>
+<li>속도 표기는 <strong>&quot;average of the run&quot;</strong> — 순간 최고값이 아니라 그 실행 구간 평균.</li>
+<li>원문 문장은 &quot;1M de contexto: 185 tok/seg&quot; 로 읽히지만, 화면 증거가 말하는 것은 <strong>&quot;1M 을 설정해 두고, 짧은 컨텍스트에서 185&quot;</strong> 이다.</li>
+<li>prefill(입력 처리) 속도와 긴 컨텍스트에서의 decode 속도는 화면에 없다. 댓글에서도 정확히 그 두 가지를 되묻는다 — &quot;what about prefill?&quot;, &quot;what&#x27;s the tps for full context?&quot;.</li>
+</ul>
+<h2>왜 36GB 모델이 16GB 카드에서 도는가</h2>
+<ul>
+<li>Qwen4-35B-A3B 는 MoE 로 총 35B 중 활성 3B 만 계산한다. 그래서 dense 27B 대비 연산량이 크게 가볍다.</li>
+<li>화면의 <strong>4,142 experts cached</strong> 는 expert 가중치 일부만 VRAM 에 상주시키고 나머지는 시스템 RAM 에서 스트리밍한다는 뜻으로 읽힌다. 시스템 RAM 50.7/64GB 사용이 그 방증이다.</li>
+<li>파일 실측: <code>UD-Q4<em>K</em>XL</code> 은 2샤드 <strong>24.72GB + 11.52GB = 36.24GB</strong>. 16GB VRAM 에 통째로 들어갈 수 없는 크기다.</li>
+<li>두 번째 샤드 11.52GB 는 저장소의 <code>engram</code> 폴더 몫(룩업 테이블)이다. 가중치와 별도로 잡히는 용량이라 &quot;모델 크기&quot; 를 말할 때 어느 쪽을 세는지에 따라 숫자가 달라진다.</li>
+</ul>
+<h2>1차 출처 대조 (실측 확인)</h2>
+<table><thead><tr><th>항목</th><th>실측값</th><th>출처</th><th>판단</th></tr></thead><tbody>
+<tr><td>공개일</td><td><strong>2026-12-03</strong></td><td>HF API</td><td>최종수정 12-04</td></tr>
+<tr><td>라이선스</td><td><strong>Apache-2.0</strong></td><td>HF 카드</td><td>확인됨</td></tr>
+<tr><td>규모</td><td><strong>35B / 3B 활성</strong></td><td>HF 태그</td><td>MoE, 1M 컨텍스트</td></tr>
+<tr><td>입력</td><td><strong>텍스트·이미지·영상</strong></td><td>HF pipeline</td><td>image-text-to-text</td></tr>
+<tr><td>양자 용량</td><td><strong>36.24 GB</strong></td><td>HF tree</td><td>24.72 + 11.52</td></tr>
+<tr><td>다운로드</td><td><strong>33,535</strong></td><td>HF API</td><td>12-05 기준</td></tr>
+<tr><td>좋아요</td><td><strong>4,684</strong></td><td>HF API</td><td>12-05 기준</td></tr>
+<tr><td>엔진</td><td><strong>Strata, MIT</strong></td><td>GitHub</td><td>C++, ★51,400</td></tr>
+<tr><td>Strata 팩</td><td><strong>11.49 / 22.64 / 28.08</strong></td><td>README</td><td>GB, 12/24/32GiB</td></tr>
+<tr><td>최소 사양</td><td><strong>6 GiB GPU</strong></td><td>README</td><td>맥은 16GiB 부터</td></tr>
+</tbody></table>
+<p>Strata README 는 자기 팩 3종(Compact 11.49GB / Balanced 22.64GB / Ultra 28.08GB)을 따로 배포하고, &quot;모든 팩이 6GiB 그래픽카드 또는 16GiB 맥에서 시작하고 메모리가 많을수록 빨라진다&quot; 고 적는다. 지원 도구 목록에 Claude Code · Codex CLI · OpenCode · oh-my-pi · Hermes Agent · OpenClaw 가 들어 있다.</p>
+<h2>댓글 스레드 (텍스트 38건 확보 / 표시 91건)</h2>
+<p>수치를 올린 사람들 — 자기 하드웨어 실측이라고 밝힌 값들이다.</p>
+<ul>
+<li><strong>jc<em>d42</strong> — 4090 24GB + 64GB RAM, UD-IQ4</em>XS, 1M 컨텍스트. prefill 약 7,100 tok/s(1M 를 148초에 처리), decode 127~174 tok/s(컨텍스트 깊어지면 감소). 1M 캐시 재사용은 약 1초, needle 을 앞·중간·뒤 모두 찾음. Seppia 드래프트는 짧은 요청에서만 약 28% 이득. 스레드에서 가장 구체적인 실측 보고.</li>
+<li><strong>ai.bi.ci.di</strong> — UD-IQ3_XXS, 256K 컨텍스트, <strong>180 t/s</strong>. 5060Ti 16G / DDR4 64G / i5-12490F. 더 작은 양자로도 거의 같은 속도가 나온다는 반례.</li>
+<li><strong>falc410</strong> — 비전은 다음 버전까지 기다려야 하지만 3.8FN 보다 훨씬 빠르다고.</li>
+<li><strong>lokka_film</strong> — M1 Max 에서 1M 컨텍스트 40 t/s.</li>
+<li><strong>rifaldyelninoru</strong> — RX 7900 XTX + kuru.inference 로 단일 사용자 200+ TPS.</li>
+<li><strong>yasin.suzon</strong> — 5060Ti 에서 4 tok/s (반대 사례).</li>
+</ul>
+<p>질문·회의 — 로컬 구동의 필요성과 전제 조건.</p>
+<ul>
+<li><strong>saul_canina</strong> — &quot;왜 로컬인가, Opus·Fable·Neon 이 있는데&quot; (open weight 가 frontier 보다 나쁘다는 지적).</li>
+<li><strong>ivan.ai.production</strong> — &quot;멍청한데 무슨 소용&quot; (성능 회의).</li>
+<li><strong>eduardodum</strong> — Mac mini M4 24GB 로 되냐는 질문. 아직 쓸 만한 로컬 모델을 못 찾았다는 말도 함께.</li>
+<li><strong>spaceforceforyou / falc410</strong> — 12GB 로 되냐 → &quot;64GB RAM 이 필요하다&quot;. 128GB 보유자라 가능하다는 답.</li>
+<li><strong>grandmother_bo</strong> — 4070 + 32GB RAM 조합 문의.</li>
+<li><strong>caleb._.02 / devonte.otp</strong> — &quot;prefill 은?&quot; → &quot;그건 얘기 안 하자&quot;.</li>
+</ul>
+<p><strong>meta.ai 답변 7건은 Meta AI 가 자동 생성한 답</strong>이다. 사람 댓글이 아니므로 사실 근거로 쓰지 않았다. 특히 &quot;가중치 19~20GB&quot; 라는 값은 HF 실측 36.24GB 와 맞지 않고, &quot;1M KV 캐시 60GB+&quot; 도 출처 없는 추정이다. 다만 &quot;1M 컨텍스트의 병목은 VRAM 이 아니라 RAM&quot; 이라는 지적 자체는 위 실측(RAM 50.7/64GB)과 방향이 맞는다.</p>
+<h2>확인 안 된 것</h2>
+<ul>
+<li>185 tok/s 의 측정 조건(프롬프트 길이·생성 토큰 수·반복 횟수). 화면에 없다.</li>
+<li>1M 컨텍스트를 실제로 채웠을 때의 prefill·decode 속도.</li>
+<li>작성자 Chloe(@chepzel)와 Strata 개발자의 관계(동일인 여부). 포스트에 언급이 없다.</li>
+<li>포스트에 STRATA 공식 링크가 없다 — 엔진 이름은 이미지에서 읽었고, GitHub 저장소는 이름으로 검색해 찾은 것이다. 같은 이름의 모니터 프로젝트(aynair/strata-monitor)도 있어 동명 도구 혼동에 주의.</li>
+<li>표시 답글 91건 중 텍스트로 확보한 것은 38건. 나머지는 이미지·이모지·삭제 등으로 본문이 없다.</li>
+<li>조회수·리포스트 수는 화면에 라벨 없이 나와 수치를 단정하지 않았다. 좋아요 504 는 SSR 데이터의 root like_count 값.</li>
+</ul>
+<h2>언어 분포</h2>
+<p>러시아어가 다수, 영어, 인도네시아어, 베트남어, 터키어, 스페인어 혼재. Qwen4 공개 직후라 각국 로컬 LLM 커뮤니티가 한 스레드에 모인 모양새다.</p>
+<h2>참고 자료</h2>
+<ul>
+<li>원문 포스트: &lt;<a href="https://www.threads.com/@chepzel/post/Dgi4ndYiMgA&gt;">https://www.threads.com/@chepzel/post/Dgi4ndYiMgA&gt;</a></li>
+<li>모델 카드: &lt;<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B&gt;">https://huggingface.co/Qwen/Qwen4-35B-A3B&gt;</a></li>
+<li>Unsloth GGUF: &lt;<a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF&gt;">https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF&gt;</a></li>
+<li>Strata 저장소: &lt;<a href="https://github.com/Niko1221/Strata&gt;">https://github.com/Niko1221/Strata&gt;</a></li>
+<li>Strata 팩: &lt;<a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata&gt;">https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata&gt;</a></li>
+<li>vLLM day-0 지원: &lt;<a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b&gt;">https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b&gt;</a></li>
+<li>Unsloth 로컬 실행 가이드: &lt;<a href="https://docs.unsloth.ai/models/qwen4&gt;">https://docs.unsloth.ai/models/qwen4&gt;</a></li>
+</ul><section class="sourcebox"><h2>Source Trace</h2><ul><li><code>News-Links/2026-12-05 Qwen4-35B-A3B 4080 185tok/README.md</code></li></ul></section><section class="related"><h2>같은 카테고리 다른 글 — AI 에이전트·코딩</h2><ul><li><span class="card-date">2026-12-06</span> <a href="gemma4-31b-최적화-실전-기록-quietbox2-4칩-262k-context-200-300-t-s-u.html?v=20261208-105254-KST">Gemma4 31B 최적화 실전 기록 — QuietBox2 4칩, 262K context, 200~300 t s u</a></li><li><span class="card-date">2026-12-06</span> <a href="야망이-에이전트의-병목이다-your-ambition-is-your-agent-s-bottleneck.html?v=20261208-105254-KST">야망이 에이전트의 병목이다 (Your Ambition is your Agent&#x27;s Bottleneck)</a></li><li><span class="card-date">2026-12-05</span> <a href="lucian-ux-ui-prompt-로그인-결제-없이-480개-ui-요소-복붙.html?v=20261208-105254-KST">Lucian UX UI Prompt — 로그인·결제 없이 480개 UI 요소 복붙</a></li><li><span class="card-date">2026-12-05</span> <a href="나만의-메신저-만들기-텔레그램이-공개한-것과-공개하지-않은-것.html?v=20261208-105254-KST">나만의 메신저 만들기 — 텔레그램이 공개한 것과 공개하지 않은 것</a></li><li><span class="card-date">2026-12-05</span> <a href="27년까지-집을-팔아야-하는-이유-장기보유특별공제-2029년부터-보유분-폐지.html?v=20261208-105254-KST">27년까지 집을 팔아야 하는 이유 — 장기보유특별공제, 2029년부터 보유분 폐지</a></li></ul></section><div class="footer">Generated from Obsidian Wikis/ai-agent. Raw markdown files are not included in this repository; their reviewed body content is rendered into these public wiki pages.</div></main></body></html>
